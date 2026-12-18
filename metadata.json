@@ -1,0 +1,6 @@
+{
+  "name": "VYROX - Advanced Media Downloader & Preview Platform",
+  "description": "VYROX next-generation media downloader featuring mandatory preview before download system, multi-platform support, and robust backend streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
